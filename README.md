@@ -43,6 +43,9 @@ Swiggy-Food-Delivery-Analysis/
 - State-wise record distribution
 - Interactive slicers
 
+## Dashboard Preview
+![Swiggy Food Delivery Analytics Dashboard](screenshots/Swiggy_Dashboard.png)
+
 ## Key Dataset Information
 - Records: 197,403
 - Restaurants: 993 (Python EDA result; verify against Power BI)
